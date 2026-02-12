@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">WebStudio</div>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header id="hero">
+    <h1>Build Your Dream Website</h1>
+    <p>Modern | Responsive | Professional</p>
+    <a href="#contact" class="btn">Start Now</a>
+</header>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        We are a creative web designing team helping students and businesses
+        build clean and responsive websites using modern technologies.
+    </p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+
+    <div class="features">
+        <div class="box">
+            <h3>Website Design</h3>
+            <p>Clean and modern UI designs.</p>
+        </div>
+
+        <div class="box">
+            <h3>Responsive Layout</h3>
+            <p>Mobile-friendly websites.</p>
+        </div>
+
+        <div class="box">
+            <h3>Portfolio Creation</h3>
+            <p>Personal portfolio for students.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>What Clients Say</h2>
+    <p>"Amazing work! Very clean and professional design."</p>
+    <h4>- Rahul Sharma</h4>
+</section>
+
+
+<section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <p>
+        We focus on clean code, modern design, and responsive layouts.
+        Our goal is to help beginners and businesses create strong online presence.
+    </p>
+
+    <ul>
+        <li>✔ 100% Responsive Design</li>
+        <li>✔ Clean and Structured Code</li>
+        <li>✔ Fast Loading Websites</li>
+        <li>✔ Beginner Friendly Projects</li>
+    </ul>
+</section>
+
+
+<section class="process">
+    <h2>Our Working Process</h2>
+
+    <div class="steps">
+        <div>
+            <h3>1. Planning</h3>
+            <p>We understand your idea and plan the website structure.</p>
+        </div>
+
+        <div>
+            <h3>2. Designing</h3>
+            <p>We design a clean and attractive layout.</p>
+        </div>
+
+        <div>
+            <h3>3. Development</h3>
+            <p>We build the website using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div>
+            <h3>4. Launch</h3>
+            <p>Your website goes live and ready for users.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Have a project in mind? Let's work together.</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 WebStudio | Designed by Saheli</p>
+</footer>
+
+<script>
+    document.querySelector("form").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Thank you! Your message has been sent.");
+    });
+</script>
+
+</body>
+</html>
